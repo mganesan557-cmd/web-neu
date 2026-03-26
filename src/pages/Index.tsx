@@ -4,7 +4,6 @@ import AboutSection from "@/components/AboutSection";
 import ServicesSection from "@/components/ServicesSection";
 import OurWorkSection from "@/components/OurWorkSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
-import TestimonialsSection from "@/components/TestimonialsSection";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
 import SiteChatbot from "@/components/SiteChatbot";
@@ -19,7 +18,6 @@ const Index = () => {
         <ServicesSection />
         <OurWorkSection />
         <WhyChooseUs />
-        <TestimonialsSection />
         <FinalCTA />
         <Footer />
       </div>
